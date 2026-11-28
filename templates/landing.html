@@ -4,6 +4,12 @@
 
 {% block content %}
 
+<!-- Animated Background -->
+<div class="bg-animation" aria-hidden="true">
+    <canvas id="bg-canvas"></canvas>
+</div>
+<div class="bg-overlay" aria-hidden="true"></div>
+
 <section class="hero">
     <div class="hero-inner">
         <div class="hero-badge">Personal Finance Tracker</div>
@@ -89,4 +95,7 @@
     </div>
 </section>
 
+{% endblock %}
+
+{% block footer %}
 {% endblock %}

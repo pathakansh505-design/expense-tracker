@@ -7,7 +7,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v=9">
     {% block head %}{% endblock %}
 </head>
 <body>
@@ -31,13 +31,20 @@
 
     <footer class="footer">
         <div class="footer-inner">
+            {% block footer %}
             <span class="brand-icon">◈</span>
             <span class="footer-name">Spendly</span>
             <p class="footer-copy">Track every rupee. Own your finances.</p>
+            <div class="footer-links">
+                <a href="#" class="footer-link">Terms & Conditions</a>
+                <span class="footer-divider">·</span>
+                <a href="#" class="footer-link">Privacy Policy</a>
+            </div>
+            {% endblock %}
         </div>
     </footer>
 
-    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/main.js') }}?v=6"></script>
     {% block scripts %}{% endblock %}
 </body>
 </html>
